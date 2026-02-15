@@ -1,5 +1,7 @@
 # Recipe Explorer App
 
+**[Live Demo](https://dish-discover-zone.vercel.app/)** — https://dish-discover-zone.vercel.app — Try the app deployed on Vercel.
+
 A React app for searching and viewing recipes using the [Spoonacular API](https://spoonacular.com/food-api). Users can search by keyword and/or cuisine, browse results with pagination, and open a recipe to see full details including ingredients and step-by-step instructions.
 
 ---
